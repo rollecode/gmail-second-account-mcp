@@ -1,3 +1,7 @@
+### 1.1.1: 2026-12-08
+
+* Fix leaked connections hanging the server
+
 ### 1.1.0: 2026-10-02
 
 * Page results larger than 20 000 tokens
